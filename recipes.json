@@ -901,7 +901,6 @@
         ],
         "ingredients2": []
     },
-
     {
         "menu": "비빔국수",
         "type": "분식",
@@ -4145,7 +4144,6 @@
                 "quantity": "600",
                 "unit": "g"
             },
-            
             {
                 "name": "통후추",
                 "quantity": "1",
@@ -4364,7 +4362,7 @@
             },
             {
                 "name": "설탕",
-                "quantity": "1",    
+                "quantity": "1",
                 "unit": "큰술"
             },
             {
@@ -4840,7 +4838,6 @@
                 "quantity": "700",
                 "unit": "g"
             },
-            
             {
                 "name": "소주",
                 "quantity": "1",
@@ -5249,7 +5246,6 @@
         "type": "탕",
         "link": "https://chef-choice.tistory.com/753",
         "ingredients1": [
-            
             {
                 "name": "삼계탕 약재",
                 "quantity": "1",
@@ -5348,7 +5344,6 @@
                 "quantity": "",
                 "unit": "적당량"
             },
-            
             {
                 "name": "홍합",
                 "quantity": "1",
@@ -6953,13 +6948,11 @@
                 "quantity": "3",
                 "unit": "kg"
             },
-            
             {
                 "name": "차돌박이",
                 "quantity": "1",
                 "unit": "kg"
             },
-            
             {
                 "name": "통후추",
                 "quantity": "1",
@@ -7380,7 +7373,6 @@
                 "quantity": "50",
                 "unit": "g"
             },
-            
             {
                 "name": "멸치액젓",
                 "quantity": "3",
@@ -7774,13 +7766,11 @@
                 "quantity": "3",
                 "unit": "kg"
             },
-            
             {
                 "name": "양지",
                 "quantity": "1",
                 "unit": "kg"
             },
-            
             {
                 "name": "통후추",
                 "quantity": "1",
@@ -10034,7 +10024,6 @@
                 "quantity": "",
                 "unit": "적당량"
             },
-            
             {
                 "name": "파래",
                 "quantity": "",
@@ -11112,7 +11101,6 @@
                 "quantity": "1",
                 "unit": "kg"
             },
-            
             {
                 "name": "소주",
                 "quantity": "",
@@ -14504,7 +14492,6 @@
                 "quantity": "3",
                 "unit": "kg"
             },
-            
             {
                 "name": "대파",
                 "quantity": "1",
@@ -16636,7 +16623,7 @@
                 "quantity": "2",
                 "unit": "큰술"
             },
-            { 
+            {
                 "name": "다진 마늘",
                 "quantity": "1",
                 "unit": "큰술"
@@ -17592,5 +17579,2541 @@
             }
         ],
         "ingredients2": []
+    },
+    {
+        "menu": "양배추참치덮밥",
+        "type": "밥",
+        "link": "https://www.10000recipe.com/recipe/6979508",
+        "ingredients1": [
+            {
+                "name": "양배추",
+                "quantity": "1/4",
+                "unit": "통"
+            },
+            {
+                "name": "참치캔",
+                "quantity": "1",
+                "unit": "캔"
+            },
+            {
+                "name": "대파",
+                "quantity": "1",
+                "unit": "대"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "작은술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "고추장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1/2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "고추장 달걀조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/6915088",
+        "ingredients1": [
+            {
+                "name": "계란",
+                "quantity": "10",
+                "unit": "개"
+            },
+            {
+                "name": "양파",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "3",
+                "unit": "개"
+            },
+            {
+                "name": "쪽파 또는 대파",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "멸치육수",
+                "quantity": "1.5",
+                "unit": "컵"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "고추장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "진간장",
+                "quantity": "4",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "물엿",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "1",
+                "unit": "작은술"
+            }
+        ]
+    },
+    {
+        "menu": "팽이버섯두부조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/7003451",
+        "ingredients1": [
+            {
+                "name": "두부",
+                "quantity": "1",
+                "unit": "모"
+            },
+            {
+                "name": "팽이버섯",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "대파",
+                "quantity": "15",
+                "unit": "cm"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "대패 제육볶음",
+        "type": "볶음",
+        "link": "https://www.10000recipe.com/recipe/7030132",
+        "ingredients1": [
+            {
+                "name": "대패삼겹살",
+                "quantity": "700",
+                "unit": "g"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/2",
+                "unit": "대"
+            },
+            {
+                "name": "양파",
+                "quantity": "1",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "고추장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "진간장",
+                "quantity": "5",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "매실액",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "간장버터 새송이구이",
+        "type": "구이",
+        "link": "https://www.10000recipe.com/recipe/7018465",
+        "ingredients1": [
+            {
+                "name": "새송이버섯",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "쪽파",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "버터",
+                "quantity": "1",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "올리고당",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "간장",
+                "quantity": "5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "오이고추된장무침",
+        "type": "무침",
+        "link": "https://www.10000recipe.com/recipe/7009944",
+        "ingredients1": [
+            {
+                "name": "오이고추",
+                "quantity": "7",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "된장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고추장",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "시금치무침",
+        "type": "무침",
+        "link": "https://www.10000recipe.com/recipe/7022775",
+        "ingredients1": [
+            {
+                "name": "시금치",
+                "quantity": "300",
+                "unit": "g"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "소금",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참치액",
+                "quantity": "1.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "깨소금",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "양파소세지볶음",
+        "type": "볶음",
+        "link": "https://www.10000recipe.com/recipe/6989690",
+        "ingredients1": [
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "소세지",
+                "quantity": "300",
+                "unit": "g"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "굴소스",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "새송이버섯 버터굴소스볶음",
+        "type": "볶음",
+        "link": "https://www.10000recipe.com/recipe/6993517",
+        "ingredients1": [
+            {
+                "name": "새송이버섯",
+                "quantity": "1",
+                "unit": "팩"
+            },
+            {
+                "name": "버터",
+                "quantity": "20",
+                "unit": "g"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "굴소스",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "진간장",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "우삼겹콩나물국",
+        "type": "국",
+        "link": "https://www.10000recipe.com/recipe/7002422",
+        "ingredients1": [
+            {
+                "name": "우삼겹",
+                "quantity": "250",
+                "unit": "g"
+            },
+            {
+                "name": "콩나물",
+                "quantity": "200",
+                "unit": "g"
+            },
+            {
+                "name": "대파",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "고춧가루",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "국간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "액젓",
+                "quantity": "1.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "새우연두부달걀탕",
+        "type": "탕",
+        "link": "https://www.10000recipe.com/recipe/6847470",
+        "ingredients1": [
+            {
+                "name": "연두부",
+                "quantity": "1",
+                "unit": "팩"
+            },
+            {
+                "name": "새우",
+                "quantity": "10~12",
+                "unit": "마리"
+            },
+            {
+                "name": "계란",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "송송 썬 쪽파",
+                "quantity": "1~2",
+                "unit": "줌"
+            },
+            {
+                "name": "다시마",
+                "quantity": "1",
+                "unit": "장"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "1~1.5",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "김치 콩나물국",
+        "type": "국",
+        "link": "https://www.10000recipe.com/recipe/7003388",
+        "ingredients1": [
+            {
+                "name": "묵은지",
+                "quantity": "1/2",
+                "unit": "포기"
+            },
+            {
+                "name": "콩나물",
+                "quantity": "200",
+                "unit": "g"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "멸치다시마티백",
+                "quantity": "1",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "국간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참치액",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "소금",
+                "quantity": "1",
+                "unit": "작은술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다시다",
+                "quantity": "1",
+                "unit": "작은술"
+            }
+        ]
+    },
+    {
+        "menu": "오징어무국",
+        "type": "국",
+        "link": "https://www.10000recipe.com/recipe/6989529",
+        "ingredients1": [
+            {
+                "name": "오징어",
+                "quantity": "2",
+                "unit": "마리"
+            },
+            {
+                "name": "무",
+                "quantity": "1/4",
+                "unit": "개"
+            },
+            {
+                "name": "애호박",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "3",
+                "unit": "개"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "들기름",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "국간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "액젓",
+                "quantity": "2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "감자 계란국",
+        "type": "국",
+        "link": "https://www.10000recipe.com/recipe/7029194",
+        "ingredients1": [
+            {
+                "name": "감자",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "계란",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/4",
+                "unit": "개"
+            },
+            {
+                "name": "대파",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "코인 육수",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "국간장",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "소금",
+                "quantity": "0.3",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "참치 두부조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/7041518",
+        "ingredients1": [
+            {
+                "name": "두부",
+                "quantity": "1",
+                "unit": "모"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/2",
+                "unit": "단"
+            },
+            {
+                "name": "참치",
+                "quantity": "1/2",
+                "unit": "캔"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고추장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참치액",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "두부짜글이",
+        "type": "찌개",
+        "link": "https://www.10000recipe.com/recipe/6910367",
+        "ingredients1": [
+            {
+                "name": "두부",
+                "quantity": "1",
+                "unit": "모"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "2",
+                "unit": "개"
+            },
+            {
+                "name": "대파",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "고춧가루",
+                "quantity": "1.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "고추장",
+                "quantity": "1.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1/2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "숙주버섯찌개",
+        "type": "찌개",
+        "link": "https://www.10000recipe.com/recipe/6854147",
+        "ingredients1": [
+            {
+                "name": "느타리버섯",
+                "quantity": "1",
+                "unit": "팩"
+            },
+            {
+                "name": "숙주",
+                "quantity": "2",
+                "unit": "줌"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "식용유",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "국간장",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "멸치 다시팩",
+                "quantity": "6",
+                "unit": "큰술"
+            },
+            {
+                "name": "소금",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "스팸순두부찌개",
+        "type": "찌개",
+        "link": "https://www.10000recipe.com/recipe/7008060",
+        "ingredients1": [
+            {
+                "name": "스팸",
+                "quantity": "1",
+                "unit": "캔"
+            },
+            {
+                "name": "순두부",
+                "quantity": "2",
+                "unit": "봉지"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/2",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "진간장",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "오징어찌개",
+        "type": "찌개",
+        "link": "https://www.10000recipe.com/recipe/6834020",
+        "ingredients1": [
+            {
+                "name": "오징어",
+                "quantity": "1",
+                "unit": "마리"
+            },
+            {
+                "name": "애호박",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "콩나물",
+                "quantity": "3",
+                "unit": "줌"
+            },
+            {
+                "name": "대파",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "멸치 국물다시용",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "식용유",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 대파",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "국간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고추장",
+                "quantity": "1",
+                "unit": "작은술"
+            },
+            {
+                "name": "소금",
+                "quantity": "1",
+                "unit": "작은술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "굴소스 팽이버섯 계란덮밥",
+        "type": "밥",
+        "link": "https://www.10000recipe.com/recipe/7065887",
+        "ingredients1": [
+            {
+                "name": "밥",
+                "quantity": "1",
+                "unit": "공기"
+            },
+            {
+                "name": "팽이버섯",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "계란",
+                "quantity": "2",
+                "unit": "개"
+            },
+            {
+                "name": "대파",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "식용유",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "베이컨덮밥",
+        "type": "밥",
+        "link": "https://www.10000recipe.com/recipe/6957003",
+        "ingredients1": [
+            {
+                "name": "베이컨",
+                "quantity": "6",
+                "unit": "장"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "진간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1/2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "대파소시지 달걀볶음밥",
+        "type": "밥",
+        "link": "https://www.10000recipe.com/recipe/6984423",
+        "ingredients1": [
+            {
+                "name": "대파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "소시지",
+                "quantity": "14",
+                "unit": "개"
+            },
+            {
+                "name": "계란",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "밥",
+                "quantity": "1",
+                "unit": "공기"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "진간장",
+                "quantity": "1",
+                "unit": "숟갈"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1",
+                "unit": "숟갈"
+            },
+            {
+                "name": "소금",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "숟갈"
+            }
+        ]
+    },
+    {
+        "menu": "팽이버섯 덮밥",
+        "type": "밥",
+        "link": "https://www.10000recipe.com/recipe/6933760",
+        "ingredients1": [
+            {
+                "name": "팽이버섯",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "대파",
+                "quantity": "1",
+                "unit": "줌"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "계란",
+                "quantity": "1",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "참기름",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "양배추 닭가슴살 덮밥",
+        "type": "밥",
+        "link": "https://www.10000recipe.com/recipe/7045536",
+        "ingredients1": [
+            {
+                "name": "양배추",
+                "quantity": "1/4",
+                "unit": "개"
+            },
+            {
+                "name": "닭가슴살",
+                "quantity": "100",
+                "unit": "g"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "계란",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "밥",
+                "quantity": "1/2",
+                "unit": "공기"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "진간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참치액",
+                "quantity": "1",
+                "unit": "작은술"
+            },
+            {
+                "name": "올리브유",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "알룰로스 올리고당 대체 가능",
+                "quantity": "1",
+                "unit": "작은술"
+            },
+            {
+                "name": "파슬리가루",
+                "quantity": "1",
+                "unit": "작은술"
+            }
+        ]
+    },
+    {
+        "menu": "비엔나 만두 강정",
+        "type": "분식",
+        "link": "https://www.10000recipe.com/recipe/6877253",
+        "ingredients1": [
+            {
+                "name": "만두",
+                "quantity": "10",
+                "unit": "개"
+            },
+            {
+                "name": "비엔나소세지 작은거",
+                "quantity": "1",
+                "unit": "봉지"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고추장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "케찹",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "작은술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "면두부 새우오일파스타",
+        "type": "기타",
+        "link": "https://www.10000recipe.com/recipe/6939082",
+        "ingredients1": [
+            {
+                "name": "통마늘",
+                "quantity": "7~10",
+                "unit": "개"
+            },
+            {
+                "name": "새우",
+                "quantity": "6~8",
+                "unit": "마리"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "올리브유",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "소금",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "대패 우유 카레우동",
+        "type": "커리",
+        "link": "https://www.10000recipe.com/recipe/7010409",
+        "ingredients1": [
+            {
+                "name": "우동면",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            },
+            {
+                "name": "우유",
+                "quantity": "300",
+                "unit": "ml"
+            },
+            {
+                "name": "고형카레",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "대패삼겹살",
+                "quantity": "100",
+                "unit": "g"
+            }
+        ],
+        "ingredients2": []
+    },
+    {
+        "menu": "깐풍만두",
+        "type": "분식",
+        "link": "https://www.10000recipe.com/recipe/6835071",
+        "ingredients1": [
+            {
+                "name": "만두",
+                "quantity": "500",
+                "unit": "g"
+            },
+            {
+                "name": "냉장고속채소",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "식초",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "0.5",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "에어프라이어 깐풍만두",
+        "type": "분식",
+        "link": "https://www.10000recipe.com/recipe/6907784",
+        "ingredients1": [
+            {
+                "name": "만두",
+                "quantity": "13",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "식초",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/3",
+                "unit": "큰술"
+            },
+            {
+                "name": "홍고추",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "소세지강정",
+        "type": "반찬",
+        "link": "https://www.10000recipe.com/recipe/6933414",
+        "ingredients1": [
+            {
+                "name": "소세지",
+                "quantity": "30",
+                "unit": "개"
+            },
+            {
+                "name": "양파",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "캐첩",
+                "quantity": "5",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "식초",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "애호박버섯볶음",
+        "type": "볶음",
+        "link": "https://www.10000recipe.com/recipe/6991123",
+        "ingredients1": [
+            {
+                "name": "느타리버섯",
+                "quantity": "400",
+                "unit": "g"
+            },
+            {
+                "name": "애호박",
+                "quantity": "2",
+                "unit": "개"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "식용유",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "소금",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "시금치 계란볶음",
+        "type": "볶음",
+        "link": "https://www.10000recipe.com/recipe/7017809",
+        "ingredients1": [
+            {
+                "name": "시금치",
+                "quantity": "150",
+                "unit": "g"
+            },
+            {
+                "name": "계란",
+                "quantity": "4",
+                "unit": "개"
+            },
+            {
+                "name": "버터",
+                "quantity": "20",
+                "unit": "g"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "소금",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "올리브유",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "굴소스 느타리버섯볶음",
+        "type": "볶음",
+        "link": "https://www.10000recipe.com/recipe/7045900",
+        "ingredients1": [
+            {
+                "name": "느타리버섯",
+                "quantity": "125",
+                "unit": "g"
+            },
+            {
+                "name": "양파",
+                "quantity": "35",
+                "unit": "g"
+            },
+            {
+                "name": "당근",
+                "quantity": "30",
+                "unit": "g"
+            },
+            {
+                "name": "대파",
+                "quantity": "15",
+                "unit": "g"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "0.4",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "굴소스",
+                "quantity": "0.7~0.8",
+                "unit": "큰술"
+            },
+            {
+                "name": "식용유",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "소금",
+                "quantity": "0.2",
+                "unit": "작은술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "참치쌈장",
+        "type": "반찬",
+        "link": "https://www.10000recipe.com/recipe/7004229",
+        "ingredients1": [
+            {
+                "name": "참치",
+                "quantity": "1",
+                "unit": "캔"
+            },
+            {
+                "name": "양파",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "3",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "식용유",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "된장",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "고추장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "매실액",
+                "quantity": "2/3",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "스팸감자조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/6984517",
+        "ingredients1": [
+            {
+                "name": "감자",
+                "quantity": "2",
+                "unit": "개"
+            },
+            {
+                "name": "스팸",
+                "quantity": "200",
+                "unit": "g"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "진간장",
+                "quantity": "4",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "4",
+                "unit": "큰술"
+            },
+            {
+                "name": "후추",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "감자조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/7053273",
+        "ingredients1": [
+            {
+                "name": "감자",
+                "quantity": "3",
+                "unit": "개"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "진간장",
+                "quantity": "4",
+                "unit": "큰술"
+            },
+            {
+                "name": "굴소스",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "5",
+                "unit": "큰술"
+            },
+            {
+                "name": "페퍼론치노",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "떡 베이컨 간장조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/6843136",
+        "ingredients1": [
+            {
+                "name": "베이컨",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "대파",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "떡",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "간장",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "참기름",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "물엿",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "식용유",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "새송이버섯 간장조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/7013562",
+        "ingredients1": [
+            {
+                "name": "새송이버섯",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/4",
+                "unit": "대"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1/2",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "식용유",
+                "quantity": "3",
+                "unit": "큰술"
+            },
+            {
+                "name": "진간장",
+                "quantity": "3.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "깨소금",
+                "quantity": "1/2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "매운 팽이버섯조림",
+        "type": "조림",
+        "link": "https://www.10000recipe.com/recipe/6978378",
+        "ingredients1": [
+            {
+                "name": "팽이버섯",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "쪽파",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "1~2",
+                "unit": "개"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "식용유",
+                "quantity": "",
+                "unit": "적당량"
+            },
+            {
+                "name": "고추장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "도토리묵김무침",
+        "type": "무침",
+        "link": "https://www.10000recipe.com/recipe/7005830",
+        "ingredients1": [
+            {
+                "name": "도토리묵",
+                "quantity": "1/2",
+                "unit": "모"
+            },
+            {
+                "name": "조미김",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "다진 대파",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "진간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "매운 콩나물무침",
+        "type": "무침",
+        "link": "https://www.10000recipe.com/recipe/7025833",
+        "ingredients1": [
+            {
+                "name": "콩나물",
+                "quantity": "300",
+                "unit": "g"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/2",
+                "unit": "대"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "고춧가루",
+                "quantity": "1.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛소금",
+                "quantity": "1/3",
+                "unit": "큰술"
+            },
+            {
+                "name": "멸치액젓",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "국간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "청경채 된장무침",
+        "type": "무침",
+        "link": "https://www.10000recipe.com/recipe/7003487",
+        "ingredients1": [
+            {
+                "name": "청경채",
+                "quantity": "150",
+                "unit": "g"
+            },
+            {
+                "name": "쪽파",
+                "quantity": "2",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "된장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1/2",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1/3",
+                "unit": "큰술"
+            },
+            {
+                "name": "매실액",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "들기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "1/2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "오이 부추 무침",
+        "type": "무침",
+        "link": "https://www.10000recipe.com/recipe/7029407",
+        "ingredients1": [
+            {
+                "name": "오이",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "부추",
+                "quantity": "1",
+                "unit": "줌"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/4",
+                "unit": "개"
+            },
+            {
+                "name": "청양고추",
+                "quantity": "1",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "고추장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "간장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "식초",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "",
+                "unit": "적당량"
+            }
+        ]
+    },
+    {
+        "menu": "떠먹는 치즈감자",
+        "type": "찜",
+        "link": "https://www.10000recipe.com/recipe/6910706",
+        "ingredients1": [
+            {
+                "name": "감자",
+                "quantity": "2",
+                "unit": "개"
+            },
+            {
+                "name": "베이컨",
+                "quantity": "4",
+                "unit": "줄"
+            },
+            {
+                "name": "모짜렐라 치즈",
+                "quantity": "1",
+                "unit": "주먹"
+            },
+            {
+                "name": "우유",
+                "quantity": "2",
+                "unit": "큰술"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "후추",
+                "quantity": "1",
+                "unit": "꼬집"
+            }
+        ]
+    },
+    {
+        "menu": "순두부찜",
+        "type": "찜",
+        "link": "https://www.10000recipe.com/recipe/6975337",
+        "ingredients1": [
+            {
+                "name": "순두부",
+                "quantity": "1",
+                "unit": "개"
+            },
+            {
+                "name": "대파",
+                "quantity": "1/2",
+                "unit": "대"
+            },
+            {
+                "name": "홍고추",
+                "quantity": "1",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "다진 마늘",
+                "quantity": "0.5",
+                "unit": "큰술"
+            },
+            {
+                "name": "진간장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "참치액",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "차돌박이찜",
+        "type": "찜",
+        "link": "https://www.10000recipe.com/recipe/6881099",
+        "ingredients1": [
+            {
+                "name": "차돌박이",
+                "quantity": "10",
+                "unit": "장"
+            },
+            {
+                "name": "깻잎",
+                "quantity": "5",
+                "unit": "장"
+            },
+            {
+                "name": "팽이버섯",
+                "quantity": "1",
+                "unit": "묶음"
+            },
+            {
+                "name": "숙주",
+                "quantity": "1",
+                "unit": "주먹"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "미소된장",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "마요네즈",
+                "quantity": "1",
+                "unit": "숟갈"
+            },
+            {
+                "name": "올리고당",
+                "quantity": "1",
+                "unit": "숟갈"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "0.5",
+                "unit": "숟갈"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "0.3",
+                "unit": "숟갈"
+            },
+            {
+                "name": "청양고추 다진것",
+                "quantity": "1",
+                "unit": "개"
+            }
+        ]
+    },
+    {
+        "menu": "급식 달걀찜",
+        "type": "찜",
+        "link": "https://www.10000recipe.com/recipe/6988709",
+        "ingredients1": [
+            {
+                "name": "계란",
+                "quantity": "7",
+                "unit": "개"
+            },
+            {
+                "name": "당근",
+                "quantity": "1/4",
+                "unit": "개"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/4",
+                "unit": "개"
+            },
+            {
+                "name": "쪽파",
+                "quantity": "4",
+                "unit": "대"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "참치액",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "맛술",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "소금",
+                "quantity": "1/4",
+                "unit": "큰술"
+            },
+            {
+                "name": "참깨",
+                "quantity": "1/2",
+                "unit": "큰술"
+            }
+        ]
+    },
+    {
+        "menu": "소시지콩나물찜",
+        "type": "찜",
+        "link": "https://www.10000recipe.com/recipe/6899265",
+        "ingredients1": [
+            {
+                "name": "콩나물",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "비엔나소시지",
+                "quantity": "1",
+                "unit": "봉지"
+            },
+            {
+                "name": "대파",
+                "quantity": "1",
+                "unit": "대"
+            },
+            {
+                "name": "양파",
+                "quantity": "1/2",
+                "unit": "개"
+            }
+        ],
+        "ingredients2": [
+            {
+                "name": "고추장",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "고춧가루",
+                "quantity": "2",
+                "unit": "큰술"
+            },
+            {
+                "name": "간장",
+                "quantity": "4",
+                "unit": "큰술"
+            },
+            {
+                "name": "설탕",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "다진 마늘",
+                "quantity": "1",
+                "unit": "큰술"
+            },
+            {
+                "name": "참기름",
+                "quantity": "1",
+                "unit": "큰술"
+            }
+        ]
     }
 ]
